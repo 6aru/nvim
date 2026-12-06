@@ -1,3 +1,10 @@
+<div align="center">
+  
+# Minimal native Neovim config
+
+No plugins, no plugin manager. Near-black monochrome, soft grey highlights, one thin statusline.
+Needs Neovim 0.10 or newer (`nvim --version`).
+
 <p align="center">
   <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-0.10-181818?style=for-the-badge&logo=neovim&logoColor=181818&labelColor=000000&color=ffffff" alt="Neovim"></a>
   <a href="https://github.com/6aru/nvim/stargazers"><img src="https://img.shields.io/github/stars/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
@@ -7,10 +14,7 @@
 
 </p>
 
-# Minimal native Neovim config
-
-No plugins, no plugin manager. Near-black monochrome, soft grey highlights, one thin statusline.
-Needs Neovim 0.10 or newer (`nvim --version`).
+</div>
 
 ## Install (Debian)
 ```bash
