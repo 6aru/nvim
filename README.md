@@ -4,6 +4,12 @@
   <a href="https://github.com/6aru/nvim/network/members"><img src="https://img.shields.io/github/forks/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
 </p>
 
+<p align="center"> 
+  
+  ![](https://github.com/user-attachments/assets/3c598279-10a5-4952-ab02-11a6c8f70a55)
+
+</div>
+
 # Minimal native Neovim config
 
 No plugins, no plugin manager. Near-black monochrome, soft grey highlights, one thin statusline.
