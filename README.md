@@ -10,12 +10,24 @@ No plugins, no plugin manager. Near-black monochrome, soft grey highlights, one 
 Needs Neovim 0.10 or newer (`nvim --version`).
 
 ## Install (Debian)
+```bash
+sudo apt install neovim fzf ripgrep xclip # xclip = system clipboard on X11 
+```
+```bash
+mv ~/.config/nvim ~/.config/nvim.bak # only if you already have a config
+```
 
-    sudo apt install neovim fzf ripgrep xclip   # xclip = system clipboard on X11
-    mv ~/.config/nvim ~/.config/nvim.bak        # only if you already have a config
-    mkdir -p ~/.config/nvim
-    unzip nvim-config.zip -d ~/.config/nvim
-    nvim
+## Clone this repo into place
+
+```bash
+git clone https://github.com/6aru/nvim.git ~/.config/nvim
+```
+
+## Launch Neovim
+
+```bash
+nvim
+```
 
 `fzf` is the finder (a tiny program that only runs when you press `Space f` or `Space /`).
 `ripgrep` lists files fast and powers text search; without it `Space f` falls back to `find`
