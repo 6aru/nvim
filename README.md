@@ -2,13 +2,10 @@
   <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-0.10-181818?style=for-the-badge&logo=neovim&logoColor=181818&labelColor=000000&color=ffffff" alt="Neovim"></a>
   <a href="https://github.com/6aru/nvim/stargazers"><img src="https://img.shields.io/github/stars/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
   <a href="https://github.com/6aru/nvim/network/members"><img src="https://img.shields.io/github/forks/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
+    
+  ![](https://github.com/user-attachments/assets/20d12d96-b9f8-4967-9a6f-91edda125e93)
+
 </p>
-
-<p align="center"> 
-  
-  ![](https://github.com/user-attachments/assets/3c598279-10a5-4952-ab02-11a6c8f70a55)
-
-</div>
 
 # Minimal native Neovim config
 
