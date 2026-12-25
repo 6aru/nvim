@@ -11,8 +11,8 @@ local FLAGS = table.concat({
   "--height=100%", "--border=none", "--no-preview", -- we draw the one box ourselves
   "--layout=reverse", "--no-separator", "--info=inline-right",
   "--prompt='> '", "--pointer='▌'",
-  "--color=fg:#6a6a6a,fg+:#d8d8d8,bg:-1,bg+:#1a1a1a,hl:#f0f0f0,hl+:#f0f0f0,"
-    .. "pointer:#b8b8b8,prompt:#b8b8b8,info:#4a4a4a,gutter:-1",
+  "--color=fg:#777777,fg+:#ffffff,bg:-1,bg+:#1e1e1e,hl:#e9ad0c,hl+:#e9ad0c,"
+  .. "pointer:#2a7bde,prompt:#2a7bde,info:#5d5d5d,gutter:-1",
 }, " ")
 
 local function rg_globs()
