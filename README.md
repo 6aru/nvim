@@ -10,7 +10,7 @@ Needs Neovim 0.10 or newer (`nvim --version`).
   <a href="https://github.com/6aru/nvim/stargazers"><img src="https://img.shields.io/github/stars/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
   <a href="https://github.com/6aru/nvim/network/members"><img src="https://img.shields.io/github/forks/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
     
-  ![](https://github.com/user-attachments/assets/20d12d96-b9f8-4967-9a6f-91edda125e93)
+  ![](https://github.com/user-attachments/assets/c7dfa694-a4a1-4e73-9baa-88f0d275a40a)
 
 </p>
 
