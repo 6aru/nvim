@@ -1,18 +1,17 @@
 <div align="center">
-  
-# Minimal native Neovim config
+
+![nvim Stack](https://img.shields.io/badge/Minimal%20%20Native%20%20Neovim%20%20config%20%20-000000?style=for-the-badge&labelColor=ffffff&color=000000)
+  <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-0.10-ffffff?style=for-the-badge&logo=neovim&logoColor=181818&labelColor=000000&color=ffffff" alt="Neovim"></a>
+  <a href="https://github.com/6aru/nvim/stargazers"><img src="https://img.shields.io/github/stars/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
+  <a href="https://github.com/6aru/nvim/network/members"><img src="https://img.shields.io/github/forks/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
+
 
 No plugins, no plugin manager. Near-black monochrome, soft grey highlights, one thin statusline.
 Needs Neovim 0.10 or newer (`nvim --version`).
 
-<p align="center">
-  <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-0.10-181818?style=for-the-badge&logo=neovim&logoColor=181818&labelColor=000000&color=ffffff" alt="Neovim"></a>
-  <a href="https://github.com/6aru/nvim/stargazers"><img src="https://img.shields.io/github/stars/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
-  <a href="https://github.com/6aru/nvim/network/members"><img src="https://img.shields.io/github/forks/6aru/nvim?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
     
   ![](https://github.com/user-attachments/assets/c7dfa694-a4a1-4e73-9baa-88f0d275a40a)
 
-</p>
 
 </div>
 
