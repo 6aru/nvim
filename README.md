@@ -12,6 +12,7 @@ Needs Neovim 0.10 or newer (`nvim --version`).
     
   ![](https://github.com/user-attachments/assets/c7dfa694-a4a1-4e73-9baa-88f0d275a40a)
 
+![nvim Stack](https://img.shields.io/badge/no%20plugins%20%C2%B7%20no%20plugin%20manager%20%C2%B7%20gnome-gray-black%20%C2%B7%20one%20thin%20statusline%20%C2%B7%20need%20neovim%200.10%20or%20newer-000000?style=for-the-badge&labelColor=000000&color=ffffff)
 
 </div>
 
